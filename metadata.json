@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Generative Art Canvas",
+  "description": "A generative art tool using particle systems and noise fields.",
+  "requestFramePermissions": []
+}
